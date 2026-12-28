@@ -1,0 +1,57 @@
+# Youngseo Koh
+
+**Integrated Photonics & Optical I/O Researcher** · Ph.D. Candidate in Electrical Engineering, Yale University  
+Advised by [Prof. Hong X. Tang](https://www.eng.yale.edu/tanglab/) · M.S. in Electrical Engineering, Yale University (2026) · B.S. in Electrical Engineering, KAIST (*summa cum laude*, 2023)
+
+[Portfolio](https://kys1007-coder.github.io/) · [CV (PDF)](https://kys1007-coder.github.io/Youngseo_Koh_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=UWSBetIAAAAJ) · [LinkedIn](https://www.linkedin.com/in/youngseo-koh) · [ORCID](https://orcid.org/0000-0002-5673-421X) · [kys100705@gmail.com](mailto:kys100705@gmail.com)
+
+---
+
+### Research Focuses
+
+My work bridges cleanroom nanofabrication and shot-noise-limited optical/RF measurements with multi-lane co-packaged optics (CPO) and high-speed link modeling:
+
+- **Silicon Photonics & Optical I/O:** Energy-efficient integrated optical interconnects, C-band WDM link architectures, and fabrication-tolerant photonic integrated circuits (PICs).
+- **1550 nm Coherent Optical Receivers:** Shot-noise-limited heterodyne optical detection at µW-class local oscillator power and automated PyVISA optical/RF testbed characterization.
+- **DC–35+ GHz Flip-Chip RF-Photonic Co-Packaging:** Multi-lane 50 Ω CPW RF-photonic transitions, broadband bias networks, RT5880/Si package co-design, and 300 K–4 K thermo-mechanical FEA.
+- **PAM4/PAM8 & WDM Link Modeling:** Bandwidth-limited channel equalization (MMSE-FFE/DFE), 8–16-channel WDM scaling budgets, closed-loop CDR, and large-sample Slurm/HPC Monte Carlo BER verification.
+- **Thin-Film Lithium Niobate (TFLN) & Silicon PICs:** Broadband TFLN rapid adiabatic couplers, light-recycling silicon nanophotonic delay lines, and diamond micro-optics.
+
+---
+
+### Featured Repositories
+
+| Repository | Focus | Highlights |
+| :--- | :--- | :--- |
+| [**`optical-io-wdm-link-modeling`**](https://github.com/kys1007-coder/optical-io-wdm-link-modeling) | Python · Physics & Link Modeling | Analytical and numerical suite covering 1550 nm shot-noise-limited coherent receivers, Gray-coded PAM4/PAM8 MMSE FFE/DFE, 8–16ch C-band WDM & 50 GBd energy budgets, Mueller–Müller/Early–Late CDR, 50 Ω CPW synthesis, 240-trial bias-tee Monte Carlo S21, and DC–40 GHz crosstalk (MIT licensed, full `pytest` suite). |
+| [**`kys1007-coder.github.io`**](https://github.com/kys1007-coder/kys1007-coder.github.io) | Research Portfolio & CV | Academic homepage presenting research highlights, publications with BibTeX, cleanroom/simulation background, and downloadable CV. |
+
+---
+
+### Selected Publications & Conference
+
+- **Koh, Y.** et al., *"A thermal route to coherent optical measurement,"* First-author manuscript under revision (2026).
+- Moon, S., ..., **Koh, Y.**, et al., *"Broadband thin-film lithium niobate rapid adiabatic couplers enabling highly visible two-photon interference,"* **Photonics Research** 13, 1579–1590 (2025). [DOI: 10.1364/PRJ.550799](https://doi.org/10.1364/PRJ.550799)
+- Park, S., **Koh, Y.**, et al., *"Fresnel-type solid immersion lens for efficient light collection from quantum defects in diamond,"* **Optics Express** 31, 20586–20594 (2023). [DOI: 10.1364/OE.487913](https://doi.org/10.1364/OE.487913)
+- **Koh, Y.**, Xiong, X. & Sohn, Y.-I., *"Robust, ultralow-loss, and broadband light-recycling for a nanophotonic delay line,"* **Optics Letters** 47, 2330–2333 (2022). [DOI: 10.1364/OL.457213](https://doi.org/10.1364/OL.457213)
+- Moon, S., Lee, J., **Koh, Y.**, Jang, H.-S., Jung, H. & Kwon, H., *"Rapid Adiabatic Couplers Based on Lithium Niobate-on-Insulator Platform,"* **CLEO-PR**, Paper P3_017 (2024).
+
+---
+
+### Technical Stack
+
+| Category | Tools & Methods |
+| :--- | :--- |
+| **EM, Circuit & FEA** | Lumerical FDTD/EME, COMSOL, ANSYS HFSS, Sonnet EM, MIT Meep FDTD, RCWA, ngspice / LTspice, CalculiX / Gmsh FEA |
+| **Test & Computing** | VNA, Spectrum Analyzer, High-Speed Oscilloscope, SCPI / PyVISA, Fiber-to-Chip Alignment, MATLAB, Linux / Slurm HPC |
+| **CAD, Layout & Code** | gdsfactory, KLayout, gdstk (GDSII/DRC), KiCad 8 (PCB/Gerber), CadQuery (3D STEP), Python (NumPy/SciPy/Matplotlib), Git / pytest |
+| **Cleanroom Fabrication** | E-Beam Lithography, ALD, ICP-RIE, PVD / PECVD, Optoelectronic Packaging |
+| **Languages** | Korean (Native), English (Fluent), Japanese (Intermediate) |
+
+---
+
+### Honors, Service & Teaching
+
+- **Honors & Awards:** KAIST Presidential Fellowship · *Summa Cum Laude* (GPA 4.12 / 4.30, B.S. Electrical Engineering, KAIST) · Woonhae Scholarship
+- **Academic Service & Community:** Optica Certified Reviewer · Member, Yale Optica Student Chapter
+- **Teaching & Leadership:** Teaching Assistant (`ECE 2031: Circuits and Systems Design`, Yale EE, Jan–May 2026) · Strategy Consultant (`Yale Graduate Student Consulting Club`, Apr–Jun 2026)
