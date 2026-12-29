@@ -1,7 +1,7 @@
 # Youngseo Koh
 
 **Integrated Photonics & Optical I/O Researcher** · Ph.D. Candidate in Electrical Engineering, Yale University  
-Advised by [Prof. Hong X. Tang](https://www.eng.yale.edu/tanglab/) · Qualifying Exam & Prospectus Approved (Nov 2026), M.S. Expected May 2027 · B.S. in Electrical Engineering, KAIST (*summa cum laude*, 2023)
+Advised by [Prof. Hong X. Tang](https://www.eng.yale.edu/tanglab/) · Qualifying exam passed & Prospectus approved Nov 2026 · M.S. expected May 2027 · B.S. in Electrical Engineering, KAIST (*summa cum laude*, 2023)
 
 [Portfolio](https://kys1007-coder.github.io/) · [CV (PDF)](https://kys1007-coder.github.io/Youngseo_Koh_CV.pdf) · [Google Scholar](https://scholar.google.com/citations?user=UWSBetIAAAAJ) · [LinkedIn](https://www.linkedin.com/in/youngseo-koh) · [ORCID](https://orcid.org/0000-0002-5673-421X) · [kys100705@gmail.com](mailto:kys100705@gmail.com)
 
@@ -9,10 +9,10 @@ Advised by [Prof. Hong X. Tang](https://www.eng.yale.edu/tanglab/) · Qualifying
 
 ### Research Focuses
 
-My work bridges cleanroom nanofabrication and shot-noise-sensitive optical/RF measurements with multi-lane co-packaged optics (CPO) and high-speed link modeling:
+My work bridges cleanroom nanofabrication and low-power coherent optical/RF measurements with multi-lane co-packaged optics (CPO) and high-speed link modeling:
 
 - **Silicon Photonics & Optical I/O:** Energy-efficient integrated optical interconnects, C-band WDM link architectures, and fabrication-tolerant photonic integrated circuits (PICs).
-- **1550 nm Coherent Optical Receivers:** Shot-noise-sensitive heterodyne optical detection at µW-class local oscillator power and automated PyVISA optical/RF testbed characterization.
+- **1550 nm Coherent Optical Receivers:** Low-LO heterodyne optical detection (34.5 dB measured shot-noise clearance at 100 MHz with 1.03 µW LO/detector) and automated PyVISA optical/RF testbed characterization.
 - **DC–35+ GHz Flip-Chip RF-Photonic Co-Packaging:** Multi-lane 50 Ω CPW RF-photonic transitions, broadband bias networks, RT5880/Si package co-design, and 300 K–4 K thermo-mechanical FEA.
 - **PAM4/PAM8 & WDM Link Modeling:** Bandwidth-limited channel equalization (MMSE-FFE/DFE), 8–16-channel WDM scaling budgets, closed-loop CDR, and large-sample Slurm/HPC Monte Carlo BER verification.
 - **Thin-Film Lithium Niobate (TFLN) & Silicon PICs:** Broadband TFLN rapid adiabatic couplers, light-recycling silicon nanophotonic delay lines, and diamond micro-optics.
@@ -23,7 +23,7 @@ My work bridges cleanroom nanofabrication and shot-noise-sensitive optical/RF me
 
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
-| [**`optical-io-wdm-link-modeling`**](https://github.com/kys1007-coder/optical-io-wdm-link-modeling) | Python · Physics & Link Modeling | Analytical and numerical suite covering 1550 nm shot-noise-sensitive coherent & zero-LO unipolar IM/DD 50 GBd PAM4 models, Gray-coded PAM4/PAM8 MMSE FFE/DFE, 8–16ch C-band WDM budgets, Mueller–Müller/Early–Late CDR, 50 Ω CPW synthesis, 240-trial bias-tee Monte Carlo S21, and full-SVD passive DC–40 GHz 4-port crosstalk (MIT licensed, 22-test `pytest` suite). |
+| [**`optical-io-wdm-link-modeling`**](https://github.com/kys1007-coder/optical-io-wdm-link-modeling) | Python · Physics & Link Modeling | Analytical and numerical suite covering 1550 nm low-LO coherent & zero-LO unipolar IM/DD 50 GBd PAM4 models, Gray-coded PAM4/PAM8 MMSE FFE/DFE, 8–16ch C-band WDM budgets, Mueller–Müller/Early–Late CDR, 50 Ω CPW synthesis, 240-trial bias-tee Monte Carlo S21, and full-SVD passive DC–40 GHz 4-port crosstalk (MIT licensed, 22-test `pytest` suite). |
 | [**`kys1007-coder.github.io`**](https://github.com/kys1007-coder/kys1007-coder.github.io) | Research Portfolio & CV | Academic homepage presenting research highlights, publications with BibTeX, cleanroom/simulation background, and downloadable CV. |
 
 ---
