@@ -42,7 +42,7 @@ My work bridges cleanroom nanofabrication and low-power coherent optical/RF meas
 
 | Category | Tools & Methods |
 | :--- | :--- |
-| **EM, Circuit & FEA** | Lumerical FDTD/EME, COMSOL, ANSYS HFSS, Sonnet EM, MIT Meep FDTD, RCWA, ngspice / LTspice, CalculiX / Gmsh FEA |
+| **EM, Circuit & FEA** | Lumerical FDTD/MODE/EME, COMSOL, MIT Meep FDTD, RCWA, ngspice / LTspice, CalculiX / Gmsh FEA |
 | **Test & Computing** | VNA, Spectrum Analyzer, High-Speed Oscilloscope, SCPI / PyVISA, Fiber-to-Chip Alignment, MATLAB, Linux / Slurm HPC |
 | **CAD, Layout & Code** | gdsfactory, KLayout, gdstk (GDSII/DRC), KiCad 8 (PCB/Gerber), CadQuery (3D STEP), Python (NumPy/SciPy/Matplotlib), Git / pytest |
 | **Cleanroom Fabrication** | E-Beam Lithography, ALD, ICP-RIE, PVD / PECVD, Optoelectronic Packaging |
