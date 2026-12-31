@@ -54,4 +54,4 @@ My work bridges cleanroom nanofabrication and low-power coherent optical/RF meas
 
 - **Honors & Awards:** KAIST Presidential Fellowship · *Summa Cum Laude* (GPA 4.12 / 4.30, B.S. Electrical Engineering, KAIST) · Woonhae Scholarship
 - **Academic Service & Community:** Optica Certified Reviewer (Completed Optica Reviewer Certification Course) · Member, Yale Optica Student Chapter
-- **Teaching & Leadership:** Teaching Assistant (`ECE 2031: Circuits and Systems Design`, Yale ECE, Jan–May 2026) · Strategy Consultant (`Yale Graduate Student Consulting Club`, Apr–Jun 2026)
+- **Teaching & Leadership:** Incoming Teaching Fellow (`ECE 4011 / ECE 5111: Photonics and Optoelectronics for AI Hardware`, Yale ECE, Spring 2027) · Teaching Assistant (`ECE 2031: Circuits and Systems Design`, Yale ECE, Jan–May 2026) · Strategy Consultant (`Yale Graduate Student Consulting Club`, Apr–Jun 2026)
