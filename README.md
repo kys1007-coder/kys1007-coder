@@ -9,12 +9,12 @@ Advised by [Prof. Hong X. Tang](https://www.eng.yale.edu/tanglab/) · Qualifying
 
 ### Research Focuses
 
-My work bridges cleanroom nanofabrication and low-power coherent optical/RF measurements with multi-lane co-packaged optics (CPO) and high-speed link modeling:
+I characterize coherent optical receivers, design RF-photonic interfaces, and develop reproducible optical-link models. My work spans measured low-LO receiver performance, pre-fabrication cryogenic co-packaging, and simulated PAM4/WDM link optimization:
 
 - **Silicon Photonics & Optical I/O:** Energy-efficient integrated optical interconnects, C-band WDM link architectures, and fabrication-tolerant photonic integrated circuits (PICs).
 - **1550 nm Coherent Optical Receivers:** Cryogenic low-LO heterodyne optical detection (34.5 dB measured shot-noise clearance at 100 MHz with 1.03 µW LO/detector) and automated PyVISA optical/RF testbed characterization.
 - **DC–35+ GHz Flip-Chip RF-Photonic Co-Packaging:** Pre-fabrication multi-lane 50 Ω CPW RF-photonic transitions, broadband bias networks, RT5880/Si package co-design, and 300 K–4 K thermo-mechanical FEA.
-- **PAM4/PAM8 & WDM Link Modeling:** Bandwidth-limited channel equalization (MMSE-FFE/DFE), 8–16-channel WDM scaling budgets, closed-loop CDR, and large-sample Slurm/HPC Monte Carlo BER simulation.
+- **PAM4 Equalization & WDM Modeling:** Reduced simulated PAM4 BER **7.8×** (`5.19×10⁻³ → 6.64×10⁻⁴`) at 24 dB SNR in a 2M-bit comparison of 9-tap MMSE-FFE vs. 9-tap FFE + 3-tap DFE (24-pytest Python suite). Separate studies cover closed-loop Mueller–Müller CDR, 8–16ch WDM link budgets, and zero-LO 50 GBd PAM4 IM/DD optical signal energy (`<20 aJ/gross-bit` receiver-input).
 - **Thin-Film Lithium Niobate (TFLN) & Silicon PICs:** Broadband TFLN rapid adiabatic couplers, light-recycling silicon nanophotonic delay lines, and diamond micro-optics.
 
 ---
@@ -23,7 +23,7 @@ My work bridges cleanroom nanofabrication and low-power coherent optical/RF meas
 
 | Repository | Focus | Highlights |
 | :--- | :--- | :--- |
-| [**`optical-io-wdm-link-modeling`**](https://github.com/kys1007-coder/optical-io-wdm-link-modeling) | Python · Physics & Link Modeling | Analytical and numerical suite covering 1550 nm low-LO coherent & zero-LO unipolar IM/DD 50 GBd PAM4 models, Gray-coded PAM4/PAM8 MMSE FFE/DFE, 8–16ch C-band WDM budgets, Mueller–Müller/Early–Late CDR, 50 Ω CPW synthesis, 240-trial bias-tee Monte Carlo S21, and full-SVD passive DC–40 GHz 4-port crosstalk (MIT licensed, 24-test `pytest` suite). |
+| [**`optical-io-wdm-link-modeling`**](https://github.com/kys1007-coder/optical-io-wdm-link-modeling) | Python · Physics & Link Modeling | Analytical and numerical suite covering 1550 nm low-LO coherent & zero-LO unipolar IM/DD 50 GBd PAM4 models, Gray-coded PAM4/PAM8 MMSE FFE/DFE, 8–16ch C-band WDM budgets, Mueller–Müller/Early–Late CDR, 50 Ω CPW synthesis, analytical ABCD bias-tee model, and SVD-checked passive DC–40 GHz 4-port crosstalk (MIT licensed, 24-test `pytest` suite). |
 | [**`kys1007-coder.github.io`**](https://github.com/kys1007-coder/kys1007-coder.github.io) | Research Portfolio & CV | Academic homepage presenting research highlights, publications with BibTeX, cleanroom/simulation background, and downloadable CV. |
 
 ---
@@ -53,5 +53,5 @@ My work bridges cleanroom nanofabrication and low-power coherent optical/RF meas
 ### Honors, Service & Teaching
 
 - **Honors & Awards:** KAIST Presidential Fellowship · *Summa Cum Laude* (GPA 4.12 / 4.30, B.S. Electrical Engineering, KAIST) · Woonhae Scholarship
-- **Academic Service & Community:** Optica Certified Reviewer (Completed Optica Reviewer Certification Course) · Member, Yale Optica Student Chapter
-- **Teaching & Leadership:** Incoming Teaching Fellow (`ECE 4011 / ECE 5111: Photonics and Optoelectronics for AI Hardware`, Yale ECE, Spring 2027) · Teaching Assistant (`ECE 2031: Circuits and Systems Design`, Yale ECE, Jan–May 2026) · Strategy Consultant (`Yale Graduate Student Consulting Club`, Apr–Jun 2026)
+- **Academic Service & Community:** Optica Certified Reviewer (Dec 2026; Completed Optica Reviewer Certification Course) · Member, Yale Optica Student Chapter
+- **Teaching & Leadership:** Incoming Teaching Fellow (`TF10`, `ECE 4011 / ECE 5111: Photonics and Optoelectronics for AI Hardware`, Yale ECE, Spring 2027) · Teaching Fellow (`ECE 2031: Circuits and Systems Design`, Yale ECE, Jan–May 2026) · Strategy Consultant (`Yale Graduate Student Consulting Club`, Apr–Jun 2026)
